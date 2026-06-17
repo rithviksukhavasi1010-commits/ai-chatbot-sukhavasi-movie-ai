@@ -1,0 +1,174 @@
+Salaar:
+Hero: Prabhas
+Director: Prashanth Neel
+Language: Telugu
+Genre: Action
+Similar movies: KGF, Pushpa, Vikram
+
+RRR:
+Heroes: Ram Charan and Jr NTR
+Director: S. S. Rajamouli
+Language: Telugu
+Genre: Action Drama
+Similar movies: Baahubali, Magadheera
+
+Pushpa:
+Hero: Allu Arjun
+Director: Sukumar
+Language: Telugu
+Genre: Action Drama
+Similar movies: Salaar, KGF
+
+Baahubali:
+Hero: Prabhas
+Director: S. S. Rajamouli
+Language: Telugu
+Genre: Epic Action
+Similar movies: RRR, Magadheera
+
+KGF:
+Hero: Yash
+Director: Prashanth Neel
+Language: Kannada
+Genre: Action
+Similar movies: Salaar, Pushpa
+
+Vikram:
+Hero: Kamal Haasan
+Director: Lokesh Kanagaraj
+Language: Tamil
+Genre: Action Thriller
+Similar movies: Kaithi, Leo, Master
+
+Kaithi:
+Hero: Karthi
+Director: Lokesh Kanagaraj
+Language: Tamil
+Genre: Action Thriller
+Similar movies: Vikram, Leo
+
+Leo:
+Hero: Vijay
+Director: Lokesh Kanagaraj
+Language: Tamil
+Genre: Action Thriller
+Similar movies: Vikram, Kaithi
+
+Interstellar:
+Hero: Matthew McConaughey
+Director: Christopher Nolan
+Language: English
+Genre: Sci-fi
+Similar movies: Arrival, The Martian, Contact
+
+Inception:
+Hero: Leonardo DiCaprio
+Director: Christopher Nolan
+Language: English
+Genre: Sci-fi Thriller
+Similar movies: Interstellar, Tenet, Shutter Island
+
+The Dark Knight:
+Hero: Christian Bale
+Director: Christopher Nolan
+Language: English
+Genre: Superhero Action
+Similar movies: Batman Begins, The Dark Knight Rises
+
+Avatar:
+Hero: Sam Worthington
+Director: James Cameron
+Language: English
+Genre: Sci-fi Adventure
+Similar movies: Avatar The Way of Water, Dune
+
+Drishyam:
+Hero: Mohanlal
+Director: Jeethu Joseph
+Language: Malayalam
+Genre: Thriller
+Similar movies: Drishyam 2, Ratsasan
+
+HIT:
+Hero: Vishwak Sen
+Director: Sailesh Kolanu
+Language: Telugu
+Genre: Crime Thriller
+Similar movies: Evaru, Kshanam
+
+Evaru:
+Hero: Adivi Sesh
+Director: Venkat Ramji
+Language: Telugu
+Genre: Thriller
+Similar movies: HIT, Kshanam
+
+Kshanam:
+Hero: Adivi Sesh
+Director: Ravikanth Perepu
+Language: Telugu
+Genre: Thriller
+Similar movies: Evaru, HIT
+
+3 Idiots:
+Hero: Aamir Khan
+Director: Rajkumar Hirani
+Language: Hindi
+Genre: Comedy Drama
+Similar movies: Chhichhore, PK
+
+PK:
+Hero: Aamir Khan
+Director: Rajkumar Hirani
+Language: Hindi
+Genre: Comedy Drama
+Similar movies: 3 Idiots, OMG
+
+Dangal:
+Hero: Aamir Khan
+Director: Nitesh Tiwari
+Language: Hindi
+Genre: Sports Drama
+Similar movies: Sultan, Bhaag Milkha Bhaag
+
+Jawan:
+Hero: Shah Rukh Khan
+Director: Atlee
+Language: Hindi
+Genre: Action
+Similar movies: Pathaan, War
+
+Pathaan:
+Hero: Shah Rukh Khan
+Director: Siddharth Anand
+Language: Hindi
+Genre: Action Thriller
+Similar movies: Jawan, War
+
+War:
+Hero: Hrithik Roshan
+Director: Siddharth Anand
+Language: Hindi
+Genre: Action Thriller
+Similar movies: Pathaan, Jawan
+
+Shutter Island:
+Hero: Leonardo DiCaprio
+Director: Martin Scorsese
+Language: English
+Genre: Psychological Thriller
+Similar movies: Inception, Gone Girl
+
+Gone Girl:
+Hero: Ben Affleck
+Director: David Fincher
+Language: English
+Genre: Thriller
+Similar movies: Shutter Island, Prisoners
+
+Prisoners:
+Hero: Hugh Jackman
+Director: Denis Villeneuve
+Language: English
+Genre: Crime Thriller
+Similar movies: Gone Girl, Zodiac
